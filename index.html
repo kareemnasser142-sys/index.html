@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signal Shield — Android Intrusion Detection System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&family=Exo+2:wght@300;400;600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NOISE OVERLAY -->
+<div class="noise-overlay"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="logo-icon"><i class="fas fa-shield-halved"></i></span>
+      <span class="logo-text">Signal<span class="accent">Shield</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#features" class="nav-link">Features</a></li>
+      <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+      <li><a href="#technology" class="nav-link">Technology</a></li>
+      <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+      <li><a href="#pricing" class="nav-link">Pricing</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#pricing" class="nav-cta">Get Protected</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ======================== HERO ======================== -->
+<section class="hero" id="home">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-scan-line"></div>
+  <div class="hero-particles" id="heroParticles"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="pulse-dot"></span>
+      <span>Real-Time Threat Detection — Active</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="line1">Your Android App.</span>
+      <span class="line2">Your <em class="accent-glow">Shield</em>.</span>
+    </h1>
+    <p class="hero-sub">
+      Signal Shield is an on-device Intrusion Detection System that monitors app permissions,
+      network traffic, and behavioral patterns — blocking threats before they reach you.
+    </p>
+    <div class="hero-actions">
+      <a href="#dashboard" class="btn btn-primary">
+        <i class="fas fa-bolt"></i> See Live Demo
+      </a>
+      <a href="#how-it-works" class="btn btn-ghost">
+        <i class="fas fa-play-circle"></i> How It Works
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num" data-count="99">0</span><span class="stat-suf">%</span>
+        <span class="stat-label">Threat Detection Rate</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num" data-count="2">0</span><span class="stat-suf">ms</span>
+        <span class="stat-label">Alert Response Time</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num" data-count="500">0</span><span class="stat-suf">+</span>
+        <span class="stat-label">Threat Signatures</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="phone-mockup">
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="phone-status-bar">
+            <span>Signal Shield</span>
+            <span class="phone-time" id="phoneTime">12:00</span>
+          </div>
+          <div class="phone-shield-area">
+            <div class="shield-ring ring1"></div>
+            <div class="shield-ring ring2"></div>
+            <div class="shield-ring ring3"></div>
+            <div class="shield-center">
+              <i class="fas fa-shield-halved"></i>
+              <span>SECURE</span>
+            </div>
+          </div>
+          <div class="phone-app-list">
+            <div class="phone-app safe"><span class="app-dot green"></span>Instagram <span class="app-score">98</span></div>
+            <div class="phone-app warn"><span class="app-dot yellow"></span>FlashLight Pro <span class="app-score">51</span></div>
+            <div class="phone-app danger"><span class="app-dot red"></span>Unknown App <span class="app-score">12</span></div>
+          </div>
+          <div class="phone-alert">
+            <i class="fas fa-triangle-exclamation"></i>
+            <span>Suspicious network call blocked</span>
+          </div>
+        </div>
+      </div>
+      <div class="phone-glow"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== ABOUT ======================== -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="section-tag"><i class="fas fa-circle-info"></i> About the Project</div>
+    <h2 class="section-title">Built to Protect. <br><span class="accent">Designed to Be Invisible.</span></h2>
+
+    <div class="about-grid">
+      <div class="about-card problem">
+        <div class="about-card-icon"><i class="fas fa-bug"></i></div>
+        <h3>The Problem</h3>
+        <p>Android's open ecosystem is a double-edged sword. Malicious apps abuse permissions, leak data silently, and communicate with remote servers — all while disguised as legitimate software. Traditional antivirus solutions are reactive, not proactive.</p>
+      </div>
+      <div class="about-card solution">
+        <div class="about-card-icon"><i class="fas fa-shield-halved"></i></div>
+        <h3>Our Solution</h3>
+        <p>Signal Shield is an on-device Intrusion Detection System that analyzes app behavior in real time. By combining signature-based detection with rule-based anomaly analysis, it catches threats that AV engines miss — instantly and silently.</p>
+      </div>
+      <div class="about-card objective">
+        <div class="about-card-icon"><i class="fas fa-crosshairs"></i></div>
+        <h3>Objectives</h3>
+        <ul>
+          <li>Monitor installed apps for permission abuse</li>
+          <li>Track network activity for suspicious patterns</li>
+          <li>Provide real-time security scoring per app</li>
+          <li>Alert users to active intrusion attempts</li>
+          <li>Operate with minimal resource footprint</li>
+        </ul>
+      </div>
+      <div class="about-card impact">
+        <div class="about-card-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>Why It Matters</h3>
+        <p>With over 3.5 billion Android devices globally, mobile malware has become the #1 attack vector for personal data theft. Signal Shield brings enterprise-grade intrusion detection to every smartphone — no root required, no cloud dependency.</p>
+      </div>
+    </div>
+
+    <!-- TEAM -->
+    <div class="team-section">
+      <h3 class="team-title">The Team</h3>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar"><i class="fas fa-user-astronaut"></i></div>
+          <h4>Ahmed Khalil</h4>
+          <span>Lead Developer & Android Engineer</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><i class="fas fa-user-shield"></i></div>
+          <h4>Sara Mostafa</h4>
+          <span>Cybersecurity Analyst & IDS Architect</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><i class="fas fa-user-gear"></i></div>
+          <h4>Omar Nasser</h4>
+          <span>Backend & Database Engineer</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><i class="fas fa-user-pen"></i></div>
+          <h4>Nour Ibrahim</h4>
+          <span>UI/UX Designer & QA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== FEATURES ======================== -->
+<section class="section features-section" id="features">
+  <div class="container">
+    <div class="section-tag"><i class="fas fa-microchip"></i> Core Capabilities</div>
+    <h2 class="section-title">Six Layers of <span class="accent">Mobile Defense</span></h2>
+    <p class="section-sub">Signal Shield operates across every attack surface of your Android device — silently, efficiently, and without compromise.</p>
+
+    <div class="features-grid">
+      <div class="feature-card" data-delay="0">
+        <div class="feature-icon-wrap"><i class="fas fa-lock-open"></i></div>
+        <h3>Permission Monitor</h3>
+        <p>Tracks every app's requested permissions and flags dangerous combinations — camera + microphone + location requested by a flashlight app is an immediate red flag.</p>
+        <div class="feature-tag">Runtime Analysis</div>
+      </div>
+      <div class="feature-card" data-delay="100">
+        <div class="feature-icon-wrap"><i class="fas fa-network-wired"></i></div>
+        <h3>Network Traffic Analysis</h3>
+        <p>Monitors DNS queries, HTTP requests, and outgoing connections. Identifies C&C server communication, data exfiltration attempts, and suspicious payload transfers.</p>
+        <div class="feature-tag">Deep Packet Inspection</div>
+      </div>
+      <div class="feature-card featured" data-delay="200">
+        <div class="feature-badge">Core Engine</div>
+        <div class="feature-icon-wrap"><i class="fas fa-fingerprint"></i></div>
+        <h3>Signature Detection</h3>
+        <p>Compares app behavior against a database of 500+ known malware signatures. Instantly identifies trojans, spyware, adware, and ransomware patterns with zero false positives.</p>
+        <div class="feature-tag">500+ Signatures</div>
+      </div>
+      <div class="feature-card" data-delay="300">
+        <div class="feature-icon-wrap"><i class="fas fa-brain"></i></div>
+        <h3>Anomaly Detection</h3>
+        <p>Rule-based engine establishes baseline behavior per app. Any deviation — unusual CPU spikes, unexpected background activity, or abnormal data uploads — triggers an alert.</p>
+        <div class="feature-tag">Behavioral Baseline</div>
+      </div>
+      <div class="feature-card" data-delay="400">
+        <div class="feature-icon-wrap"><i class="fas fa-bell"></i></div>
+        <h3>Real-Time Alerts</h3>
+        <p>Instant push notifications with full threat context — what app, what behavior, what risk level. One-tap quarantine or allow actions directly from the notification.</p>
+        <div class="feature-tag">Sub-2ms Response</div>
+      </div>
+      <div class="feature-card" data-delay="500">
+        <div class="feature-icon-wrap"><i class="fas fa-feather"></i></div>
+        <h3>Lightweight Engine</h3>
+        <p>Engineered for mobile constraints. Signal Shield runs continuously on less than 2% CPU and under 50MB RAM — no battery drain, no performance impact, no compromise.</p>
+        <div class="feature-tag">&lt;2% CPU Usage</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== HOW IT WORKS ======================== -->
+<section class="section hiw-section" id="how-it-works">
+  <div class="container">
+    <div class="section-tag"><i class="fas fa-diagram-project"></i> System Flow</div>
+    <h2 class="section-title">Detection in <span class="accent">Five Steps</span></h2>
+    <p class="section-sub">From app installation to threat resolution — Signal Shield operates autonomously across the entire detection lifecycle.</p>
+
+    <div class="steps-wrapper">
+      <div class="steps-line"></div>
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-bubble"><i class="fas fa-magnifying-glass"></i></div>
+        <div class="step-content">
+          <h3>App Scan</h3>
+          <p>On install or manual trigger, Signal Shield performs a deep APK analysis — extracting permissions, declared services, receiver components, and manifest metadata.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-bubble"><i class="fas fa-list-check"></i></div>
+        <div class="step-content">
+          <h3>Permission Analysis</h3>
+          <p>Each permission is scored by sensitivity tier. Permission combinations are cross-referenced against known abuse patterns — flagging over-privileged apps immediately.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-bubble"><i class="fas fa-wave-square"></i></div>
+        <div class="step-content">
+          <h3>Network Monitoring</h3>
+          <p>VPN-based traffic inspection captures all outgoing connections. Domain reputation checks, IP blacklist lookups, and traffic volume profiling run in real time.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-bubble"><i class="fas fa-triangle-exclamation"></i></div>
+        <div class="step-content">
+          <h3>Threat Detection</h3>
+          <p>Dual-engine analysis: signature matching against the IDS database, and anomaly scoring against the behavioral baseline. Any deviation beyond the threshold triggers classification.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">05</div>
+        <div class="step-bubble"><i class="fas fa-shield-check"></i></div>
+        <div class="step-content">
+          <h3>Alert & Remediate</h3>
+          <p>User is notified with full threat context. Actions include: block network access, revoke permissions, quarantine app, or report to the cloud threat database.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== TECHNOLOGY ======================== -->
+<section class="section tech-section" id="technology">
+  <div class="container">
+    <div class="section-tag"><i class="fas fa-code"></i> Tech Stack</div>
+    <h2 class="section-title">Built on <span class="accent">Proven Technology</span></h2>
+    <p class="section-sub">Signal Shield is engineered with production-grade tools chosen for performance, security, and Android compatibility.</p>
+
+    <div class="tech-grid">
+      <div class="tech-card">
+        <div class="tech-logo android"><i class="fab fa-android"></i></div>
+        <h3>Android SDK</h3>
+        <p>Targets Android 8.0+ with full compatibility up to Android 14. Uses AccessibilityService, VpnService, and PackageManager APIs for deep system integration.</p>
+        <div class="tech-tags"><span>API 26+</span><span>No Root</span></div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-logo kotlin"><i class="fas fa-k"></i></div>
+        <h3>Kotlin</h3>
+        <p>Primary development language. Coroutines enable concurrent monitoring tasks — simultaneous network, permission, and resource analysis with zero thread blocking.</p>
+        <div class="tech-tags"><span>Coroutines</span><span>Flow API</span></div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-logo sqlite"><i class="fas fa-database"></i></div>
+        <h3>SQLite + Room</h3>
+        <p>Offline-first threat database stores 500+ malware signatures locally. Room ORM handles real-time writes for behavioral logs and alert history with full ACID compliance.</p>
+        <div class="tech-tags"><span>Room ORM</span><span>Offline</span></div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-logo ml"><i class="fas fa-robot"></i></div>
+        <h3>ML Kit (Conceptual)</h3>
+        <p>Future roadmap includes on-device ML for behavioral classification using Google's ML Kit — enabling adaptive anomaly thresholds based on personal usage patterns.</p>
+        <div class="tech-tags"><span>TFLite</span><span>On-Device</span></div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-logo sig"><i class="fas fa-fingerprint"></i></div>
+        <h3>Signature IDS</h3>
+        <p>Curated threat signature database maintained in-app. Hash-based app fingerprinting cross-references APK signatures against known malware families from public threat feeds.</p>
+        <div class="tech-tags"><span>SHA-256</span><span>Hash Match</span></div>
+      </div>
+      <div class="tech-card">
+        <div class="tech-logo anomaly"><i class="fas fa-chart-area"></i></div>
+        <h3>Anomaly Engine</h3>
+        <p>Rule-based detection engine with configurable thresholds. Tracks 12 behavioral dimensions per app — from battery drain to DNS query frequency — building per-app profiles.</p>
+        <div class="tech-tags"><span>Rule Engine</span><span>12 Metrics</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== DASHBOARD MOCK ======================== -->
+<section class="section dashboard-section" id="dashboard">
+  <div class="container">
+    <div class="section-tag"><i class="fas fa-gauge-high"></i> Live Preview</div>
+    <h2 class="section-title">The Signal Shield <span class="accent">Dashboard</span></h2>
+    <p class="section-sub">A unified security command center — all threats, all apps, all activity in one view.</p>
+
+    <div class="dashboard-mock">
+      <!-- Sidebar -->
+      <div class="dash-sidebar">
+        <div class="dash-logo"><i class="fas fa-shield-halved"></i> SignalShield</div>
+        <nav class="dash-nav">
+          <a href="#" class="dash-nav-item active"><i class="fas fa-gauge"></i> Dashboard</a>
+          <a href="#" class="dash-nav-item"><i class="fas fa-mobile-screen"></i> Apps</a>
+          <a href="#" class="dash-nav-item"><i class="fas fa-network-wired"></i> Network</a>
+          <a href="#" class="dash-nav-item"><i class="fas fa-bell"></i> Alerts <span class="nav-badge">3</span></a>
+          <a href="#" class="dash-nav-item"><i class="fas fa-database"></i> Signatures</a>
+          <a href="#" class="dash-nav-item"><i class="fas fa-gear"></i> Settings</a>
+        </nav>
+        <div class="dash-status">
+          <span class="status-dot active"></span> Protection Active
+        </div>
+      </div>
+
+      <!-- Main content -->
+      <div class="dash-main">
+        <!-- Top bar -->
+        <div class="dash-topbar">
+          <div class="dash-search"><i class="fas fa-search"></i> <span>Search apps...</span></div>
+          <div class="dash-topbar-right">
+            <button class="scan-btn" id="scanBtn"><i class="fas fa-radar"></i> Scan Now</button>
+            <div class="dash-notif"><i class="fas fa-bell"></i><span class="notif-dot"></span></div>
+          </div>
+        </div>
+
+        <!-- Stats row -->
+        <div class="dash-stats">
+          <div class="dash-stat-card safe-card">
+            <i class="fas fa-circle-check"></i>
+            <div><span class="dash-stat-num">24</span><span class="dash-stat-label">Safe Apps</span></div>
+          </div>
+          <div class="dash-stat-card warn-card">
+            <i class="fas fa-circle-exclamation"></i>
+            <div><span class="dash-stat-num">3</span><span class="dash-stat-label">Suspicious</span></div>
+          </div>
+          <div class="dash-stat-card danger-card">
+            <i class="fas fa-skull-crossbones"></i>
+            <div><span class="dash-stat-num">1</span><span class="dash-stat-label">Critical</span></div>
+          </div>
+          <div class="dash-stat-card info-card">
+            <i class="fas fa-shield-halved"></i>
+            <div><span class="dash-stat-num">87</span><span class="dash-stat-label">Security Score</span></div>
+          </div>
+        </div>
+
+        <!-- App list + Graph -->
+        <div class="dash-content-row">
+          <!-- App list -->
+          <div class="dash-app-list">
+            <div class="dash-panel-title">App Security Status</div>
+            <div class="app-row safe">
+              <div class="app-info"><span class="app-icon-sm"><i class="fab fa-instagram"></i></span><div><b>Instagram</b><small>Social Media</small></div></div>
+              <div class="app-right"><span class="score-badge green">98</span><span class="risk-label safe-lbl">Safe</span></div>
+            </div>
+            <div class="app-row safe">
+              <div class="app-info"><span class="app-icon-sm"><i class="fab fa-whatsapp"></i></span><div><b>WhatsApp</b><small>Messaging</small></div></div>
+              <div class="app-right"><span class="score-badge green">94</span><span class="risk-label safe-lbl">Safe</span></div>
+            </div>
+            <div class="app-row warn">
+              <div class="app-info"><span class="app-icon-sm"><i class="fas fa-flashlight"></i></span><div><b>FlashLight Pro</b><small>Utility</small></div></div>
+              <div class="app-right"><span class="score-badge yellow">51</span><span class="risk-label warn-lbl">Suspicious</span></div>
+            </div>
+            <div class="app-row warn">
+              <div class="app-info"><span class="app-icon-sm"><i class="fas fa-gamepad"></i></span><div><b>Game Booster X</b><small>Utility</small></div></div>
+              <div class="app-right"><span class="score-badge yellow">43</span><span class="risk-label warn-lbl">Suspicious</span></div>
+            </div>
+            <div class="app-row danger">
+              <div class="app-info"><span class="app-icon-sm"><i class="fas fa-question"></i></span><div><b>Unknown_APK_v2</b><small>Unknown</small></div></div>
+              <div class="app-right"><span class="score-badge red">12</span><span class="risk-label danger-lbl">Critical</span></div>
+            </div>
+          </div>
+
+          <!-- Network graph -->
+          <div class="dash-network-panel">
+            <div class="dash-panel-title">Network Activity <span class="live-badge">LIVE</span></div>
+            <canvas id="networkGraph" width="340" height="160"></canvas>
+            <div class="network-legend">
+              <span><span class="leg-dot blue-dot"></span> Normal</span>
+              <span><span class="leg-dot red-dot"></span> Suspicious</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alerts -->
+        <div class="dash-alerts">
+          <div class="dash-panel-title">Recent Alerts</div>
+          <div class="alert-row critical">
+            <i class="fas fa-skull-crossbones"></i>
+            <div class="alert-info"><b>Unknown_APK_v2</b> — Attempted C&C server connection to 192.168.X.X blocked</div>
+            <span class="alert-time">2 min ago</span>
+          </div>
+          <div class="alert-row warning">
+            <i class="fas fa-triangle-exclamation"></i>
+            <div class="alert-info"><b>FlashLight Pro</b> — Requesting RECORD_AUDIO permission without user trigger</div>
+            <span class="alert-time">14 min ago</span>
+          </div>
+          <div class="alert-row warning">
+            <i class="fas fa-triangle-exclamation"></i>
+            <div class="alert-info"><b>Game Booster X</b> — Abnormal background data upload: 4.3MB in 60s</div>
+            <span class="alert-time">31 min ago</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== PRICING ======================== -->
+<section class="section pricing-section" id="pricing">
+  <div class="container">
+    <div class="section-tag"><i class="fas fa-tag"></i> Pricing</div>
+    <h2 class="section-title">Choose Your <span class="accent">Protection Level</span></h2>
+    <p class="section-sub">From personal devices to enterprise fleets — Signal Shield scales to your needs.</p>
+
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="plan-icon"><i class="fas fa-user"></i></div>
+        <h3 class="plan-name">Individual</h3>
+        <div class="plan-price"><span class="price-cur">$</span><span class="price-num">4</span><span class="price-per">/mo</span></div>
+        <p class="plan-desc">For personal Android users who want complete mobile security without compromise.</p>
+        <ul class="plan-features">
+          <li><i class="fas fa-check"></i> Real-time threat detection</li>
+          <li><i class="fas fa-check"></i> Permission monitoring (all apps)</li>
+          <li><i class="fas fa-check"></i> Network traffic analysis</li>
+          <li><i class="fas fa-check"></i> 500+ signature database</li>
+          <li><i class="fas fa-check"></i> Push notifications & alerts</li>
+          <li><i class="fas fa-check"></i> Weekly security reports</li>
+          <li class="disabled"><i class="fas fa-times"></i> Multi-device management</li>
+          <li class="disabled"><i class="fas fa-times"></i> Enterprise dashboard</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline-plan">Get Started</a>
+      </div>
+
+      <div class="pricing-card popular">
+        <div class="popular-badge">Most Popular</div>
+        <div class="plan-icon"><i class="fas fa-users"></i></div>
+        <h3 class="plan-name">Pro</h3>
+        <div class="plan-price"><span class="price-cur">$</span><span class="price-num">12</span><span class="price-per">/mo</span></div>
+        <p class="plan-desc">For power users, developers, and small teams who need advanced visibility and control.</p>
+        <ul class="plan-features">
+          <li><i class="fas fa-check"></i> Everything in Individual</li>
+          <li><i class="fas fa-check"></i> Up to 5 devices</li>
+          <li><i class="fas fa-check"></i> Advanced anomaly detection</li>
+          <li><i class="fas fa-check"></i> Custom alert rules</li>
+          <li><i class="fas fa-check"></i> Full network logs & export</li>
+          <li><i class="fas fa-check"></i> Priority signature updates</li>
+          <li><i class="fas fa-check"></i> Detailed threat reports (PDF)</li>
+          <li class="disabled"><i class="fas fa-times"></i> Enterprise dashboard</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Get Started</a>
+      </div>
+
+      <div class="pricing-card enterprise">
+        <div class="plan-icon"><i class="fas fa-building"></i></div>
+        <h3 class="plan-name">Enterprise</h3>
+        <div class="plan-price"><span class="price-cur">$</span><span class="price-num">49</span><span class="price-per">/device/mo</span></div>
+        <p class="plan-desc">For organizations managing Android device fleets with compliance and audit requirements.</p>
+        <ul class="plan-features">
+          <li><i class="fas fa-check"></i> Everything in Pro</li>
+          <li><i class="fas fa-check"></i> Unlimited devices</li>
+          <li><i class="fas fa-check"></i> Centralized web dashboard</li>
+          <li><i class="fas fa-check"></i> MDM / EMM integration</li>
+          <li><i class="fas fa-check"></i> SIEM / SYSLOG export</li>
+          <li><i class="fas fa-check"></i> Compliance reporting (ISO/SOC)</li>
+          <li><i class="fas fa-check"></i> Dedicated security analyst</li>
+          <li><i class="fas fa-check"></i> SLA-backed 24/7 support</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline-plan">Contact Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== CONTACT ======================== -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-tag"><i class="fas fa-envelope"></i> Get In Touch</div>
+    <h2 class="section-title">Start the <span class="accent">Conversation</span></h2>
+    <p class="section-sub">Have questions about Signal Shield? Want to integrate it into your organization? We're here.</p>
+
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+          <div><h4>Email</h4><p>security@signalshield.io</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fas fa-location-dot"></i></div>
+          <div><h4>Location</h4><p>Cairo, Egypt</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fas fa-clock"></i></div>
+          <div><h4>Response Time</h4><p>Within 24 hours</p></div>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-discord"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <select>
+            <option>General Inquiry</option>
+            <option>Enterprise Sales</option>
+            <option>Technical Support</option>
+            <option>Partnership</option>
+            <option>Bug Report</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Tell us how we can help..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-btn">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-circle-check"></i> Message sent! We'll respond within 24 hours.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== FOOTER ======================== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo"><i class="fas fa-shield-halved"></i> Signal<span class="accent">Shield</span></div>
+      <p>On-device Intrusion Detection for Android. Built for humans, engineered for threats.</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h5>Product</h5>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#pricing">Pricing</a>
+    </div>
+    <div class="footer-links">
+      <h5>Company</h5>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#">Research</a>
+      <a href="#">Blog</a>
+    </div>
+    <div class="footer-links">
+      <h5>Security</h5>
+      <a href="#">Threat Database</a>
+      <a href="#">CVE Reports</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Signal Shield. Graduation Project — Faculty of Computer Science & Information Technology.</p>
+    <p class="footer-built">Built with <i class="fas fa-heart accent"></i> for Android Security</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
